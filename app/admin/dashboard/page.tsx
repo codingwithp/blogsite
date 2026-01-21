@@ -92,7 +92,7 @@ export default function AdminDashboard() {
         <div className="mb-12">
           <Link
             href="/admin/create"
-            className="inline-flex items-center gap-2 px-6 py-3 bg-[#d4b5a0] hover:bg-[#c9a892] text-white font-mono text-sm transition-all duration-300 rounded-lg"
+            className="inline-flex items-center gap-2 px-6 py-3 bg-[#b08a6f] hover:bg-[#9e765c] text-white font-mono text-sm transition-all duration-300 rounded-lg"
           >
             <Plus size={18} />
             Create New Entry

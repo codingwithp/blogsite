@@ -56,7 +56,7 @@ Just a girl in her 20s, figuring things out on her own, one thought at a time.
 
           <Link
             href="#journal"
-            className="inline-flex items-center gap-3 px-8 py-3 bg-[#d4b5a0] hover:bg-[#c9a892] text-white font-mono text-sm transition-all duration-300 rounded-full"
+            className="inline-flex items-center gap-3 px-8 py-3 bg-[#b08a6f] hover:bg-[#9e765c] text-white font-mono text-sm transition-all duration-300 rounded-full"
           >
             Explore the journal
             <ChevronDown size={16} />
@@ -85,7 +85,7 @@ Just a girl in her 20s, figuring things out on her own, one thought at a time.
             </div>
             <Link
               href="/admin/login"
-              className="text-xs uppercase tracking-widest text-[#d4b5a0] hover:text-[#c9a892] transition-colors font-mono"
+              className="text-s uppercase tracking-widest text-[#b08a6f] hover:text-[#9e765c] transition-colors font-mono"
             >
               New Entry
             </Link>

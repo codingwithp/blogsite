@@ -75,7 +75,7 @@ export default function AdminLogin() {
           <button
             type="submit"
             disabled={isLoading}
-            className="w-full px-6 py-3 bg-[#d4b5a0] hover:bg-[#c9a892] disabled:bg-[#e8ddd3] text-white font-mono text-sm transition-all duration-300 rounded-lg font-medium"
+            className="w-full px-6 py-3 bg-[#b08a6f] hover:bg-[#9e765c]  disabled:bg-[#e8ddd3] text-white font-mono text-sm transition-all duration-300 rounded-lg font-medium"
           >
             {isLoading ? "Verifying..." : "Enter Portal"}
           </button>
